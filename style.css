@@ -1,0 +1,23 @@
+body{
+    background-color: rgb(245, 235, 221);
+    text-align: center;
+}
+img{
+    align-items: center;
+    width: 750px;
+    border-radius: 20px;
+}
+.destaques{
+    width: 380px;
+    height: 380px;
+    border-radius: 20px;
+    display: flex; 
+    gap: 180px;  
+}
+.destaques img{
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 20px;
+    height: auto;
+}
